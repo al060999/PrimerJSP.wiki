@@ -1,2 +1,2 @@
 ¡Bienvenido al primer wiki de PrimerJSP!
-![Imagen de funcionamiento](https://drive.google.com/file/d/1cUlr59ihR9sFKa1rd-IIEOgIoV6h3cN6/view?usp=sharing)
+![Imagen de funcionamiento](https://i.pinimg.com/564x/7b/7d/8a/7b7d8a48a716715d37523beae5101727.jpg)
